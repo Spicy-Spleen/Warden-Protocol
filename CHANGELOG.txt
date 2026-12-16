@@ -1,0 +1,4 @@
+Version 1.0.0
+
+First release, for Starsector 0.98a and 0.98.5a. Download the one that matches your game.
+* 0.98.5a version only: AI cores in a Waystation raise its stockpiles instead of cutting demand, like the base game's own cores now do.
