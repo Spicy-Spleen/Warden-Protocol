@@ -1,3 +1,10 @@
+Version 1.0.1
+
+* Fixed: recovering the ship a rogue or returning AI core commanded made that core vanish from the loot. You now get both. A named core always comes back when you beat the fleet that was hunting you.
+* Fixed: the same for a ship carrying cores that the Hegemony or a faction's envoy took from you.
+* Fixed: if you saved and loaded before fighting a rogue fleet, its cores could be missing from the loot.
+* Fixed: a Recusant captain on a converted ship had its skills reset every 2 seconds, which filled the game's log.
+
 Version 1.0.0
 
 First release, for Starsector 0.98a and 0.98.5a. Download the one that matches your game.
