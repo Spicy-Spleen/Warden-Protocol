@@ -5,8 +5,8 @@ A mod for Starsector that adds seven AI cores. They can run your colonies, fly y
 
 ## Download
 Get it from the [Releases page](https://github.com/Spicy-Spleen/Warden-Protocol/releases). Pick the zip that matches your game:
-- `Warden-Protocol-1.1.0-for-Starsector-0.98.5a.zip`
-- `Warden-Protocol-1.1.0-for-Starsector-0.98a.zip`
+- `Warden-Protocol-1.1.1-for-Starsector-0.98.5a.zip`
+- `Warden-Protocol-1.1.1-for-Starsector-0.98a.zip`
 
 You also need LunaLib and LazyLib.
 

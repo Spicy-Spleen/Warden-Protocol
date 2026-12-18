@@ -1,3 +1,7 @@
+Version 1.1.1
+Safe to update in the middle of a game.
+* Fixed: the game crashed while loading for players whose Java setup or speed mod uses a newer script compiler (Janino 3.0.12).
+
 Version 1.1.0
 
 New portraits, a rewritten Claude Core and text fixes. Core bonuses and skills are the same. Safe to update in the middle of a game.
@@ -23,7 +27,7 @@ Version 1.0.1
 * Fixed: recovering the ship a rogue or returning AI core commanded made that core vanish from the loot. You now get both. A named core always comes back when you beat the fleet that was hunting you.
 * Fixed: the same for a ship carrying cores that the Hegemony or a faction's envoy took from you.
 * Fixed: if you saved and loaded before fighting a rogue fleet, its cores could be missing from the loot.
-* Fixed: a Recusant captain on a converted ship had its skills reset every 2 seconds, which filled the game's log.
+* Fixed: a core captain on a converted ship could have its skills reset every 2 seconds, which filled the game's log.
 
 Version 1.0.0
 
