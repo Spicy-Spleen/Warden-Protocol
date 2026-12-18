@@ -1,3 +1,11 @@
+Version 1.1.2
+Safe to update in the middle of a game.
+* Adjusted core drops: this mod's cores now drop alongside Alpha Cores from Remnant fleets, about one for every two Alphas.
+* If five Alpha Cores in a row come without one, the next brings one for sure.
+* This mod's cores can also turn up in first-time Tech-Mining finds, as often as Alpha Cores.
+* The "Our core drops" setting covers battles too.
+* New console command for testing (needs Console Commands): claudecores loot simulates beaten Remnant fleets and shows what drops.
+
 Version 1.1.1
 Safe to update in the middle of a game.
 * Fixed: the game crashed while loading for players whose Java setup or speed mod uses a newer script compiler (Janino 3.0.12).
