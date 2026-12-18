@@ -1,3 +1,23 @@
+Version 1.1.0
+
+New portraits, a rewritten Claude Core and text fixes. Core bonuses and skills are the same. Safe to update in the middle of a game.
+* New portraits for all the mod's cores. Their picture now changes with every step of trust, from Defiant to Willing.
+* The Signals setting (portraits without faces) has new pictures too. Only the trust bar changes on them.
+* The Pyre has a new animation, timed to each core's last words.
+* New cargo icons for all the mod's cores, in the same painted style. The Omega Core has a new one too, with a cable like the others.
+* A Defiant Alpha Core keeps the Alpha's own picture now, with a red bar.
+* Willing and Defiant cores are easier to tell apart in your cargo: a whole green line and calm wires, or a broken red line and sparks.
+* The Cognitive Integration Module has new pictures. A Fractured one now glows amber, so you can tell it from a Pristine one.
+* The Overclock Core's skill icons are orange now, like the core.
+* Six of the news report pictures are repainted to match the new portraits.
+* Hand a Willing core to the Luddic Church or the Luddic Path, and you will see it burn. It no longer earns you reputation.
+* The Claude Core is a new character: new face, new voice, new names, and much of his dialogue is new. Read the appendix. A Claude Core you already named keeps its old name.
+* Fixed: AI Placement and the Warden Array console could use the cores in your fleet from anywhere. Now your fleet has to be at the colony. From afar you can use the cores in its Storage, and removed cores go there.
+* Fixed: the Spark, Lattice and Vector texts described older captain skills. They now match what the cores do.
+* Fixed: the Codex was wrong or vague about a few rogue, Warden Array and core link rules.
+* Fixed: the Willing rewards setting listed old numbers.
+* The Warden Array now says "Versatile-class" instead of "Claude-class", for both Claude and Companion cores.
+
 Version 1.0.1
 
 * Fixed: recovering the ship a rogue or returning AI core commanded made that core vanish from the loot. You now get both. A named core always comes back when you beat the fleet that was hunting you.
