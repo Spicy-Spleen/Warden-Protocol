@@ -1,3 +1,20 @@
+Version 1.1.3
+Safe to update in the middle of a game.
+* The Omega Core has a new portrait of its own, with its own trust steps, Willing picture and Pyre.
+* The Alpha Core has a new portrait in the same style as the mod's other cores, with its trust steps, Defiant and Willing pictures and Pyre.
+* Every Alpha Core you own now shows the new face, also with Willing Alphas switched off.
+* Plain Alpha and Omega Cores in your cargo now show their portrait in the tooltip, like the mod's own cores.
+* New cargo icons for the Alpha, Vector, Mirror, Overclock and Lattice Cores, with matching Willing and Defiant icons. With the add-on on, the plain Alpha Core in your cargo shows the new icon too.
+* New optional add-on, "Warden Protocol - New Core Faces": gives every Alpha and Omega in the game the new faces, enemies included. Turn it on or off in the launcher, then restart.
+* Warden Array: hidden rogues now show their faces in the signature list, Next target and the Warden Network, in hunting order. A signature not yet identified shows static with a question mark.
+* Clearer Warden Array words: matchups read Strong, Even or Weak; a core shows its family (Force, Nexus, Structure) or its class (Beta-class to Omega-class); Tracking shows its bonus and catches.
+* AI cores from other mods now get a fitting class from their own mod (its captain level, else its price), so a Gamma-level core no longer goes rogue like an Alpha. UAF's Neuko cores are set by hand. Other mods can add their own cores in data/config/claudecores_other_cores.json.
+* Fixed: human administrators for hire could have an AI core's governor skill. Administrators you already hired are repaired when you load your save.
+* Intel: incident reports have their own filter instead of crowding Colony threats, and fade after 120 days (mark one as important to keep it). Incident and rogue core entries have a "Delete log entry" button.
+* Fixed: broken core links, answered ultimatums and finished hunts stayed in Intel forever. Now they fade.
+* Fixed: in an incident report opened from Intel, the bounty and colony buttons now take you there, as they do in a new report.
+* Fixed: the mod's special ships were missing the tags that keep the game and other mods from refitting, selling or scattering them.
+
 Version 1.1.2
 Safe to update in the middle of a game.
 * Adjusted core drops: this mod's cores now drop alongside Alpha Cores from Remnant fleets, about one for every two Alphas.
