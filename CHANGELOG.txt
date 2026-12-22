@@ -1,3 +1,14 @@
+Version 1.2.0
+Safe to update in the middle of a game.
+* Something new is out there. The worst thing a colony can lose control of now comes back in a ship of its own, with guns that can be won from it and nowhere else. With a lot of luck, guns are not all it leaves behind.
+* New governor skill icons for every core, and new colony icons for Core Integration, Core Link, Core Severed and rogue fleets.
+* Core icons in your cargo: every cable end has its light now, and a few small picture flaws are gone.
+* AI Placement: more even space around each core, and long names no longer crowd their row.
+* When more than three Omega-class cores broke out together, the extra ones could never be won back. Now every one of them comes back.
+* Fixed: a ship that speeds up its own time shook off a dying core's EMP blast almost at once. It now lasts as long for them as for everyone else.
+* An integrated core now stays with its ship: the Cognitive Integration Module can't be removed while that core is in the seat. If the core ever leaves, the module can come out again.
+* The mod no longer uses any recolored ship art from the base game. If your save has one of those ships, it stays yours and simply takes the look of the game's own ship.
+
 Version 1.1.3
 Safe to update in the middle of a game.
 * The Omega Core has a new portrait of its own, with its own trust steps, Willing picture and Pyre.

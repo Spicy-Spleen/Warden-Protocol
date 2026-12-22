@@ -4,10 +4,10 @@
   "modThreadId": 36924,
   "modVersion": {
     "major": 1,
-    "minor": 1,
-    "patch": 3
+    "minor": 2,
+    "patch": 0
   },
   "starsectorVersion": "0.98a",
-  "directDownloadURL": "https://github.com/Spicy-Spleen/Warden-Protocol/releases/download/v1.1.3/Warden-Protocol-1.1.3-for-Starsector-0.98a.zip",
+  "directDownloadURL": "https://github.com/Spicy-Spleen/Warden-Protocol/releases/download/v1.2.0/Warden-Protocol-1.2.0-for-Starsector-0.98a.zip",
   "changelogURL": "https://raw.githubusercontent.com/Spicy-Spleen/Warden-Protocol/main/CHANGELOG.txt"
 }
