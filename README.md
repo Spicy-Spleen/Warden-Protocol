@@ -3,6 +3,10 @@
 
 A mod for Starsector that adds seven AI cores. They can run your colonies, fly your ships and go rogue on you.
 
+| ![The Dissident breaks apart, then grows back](pictures/dissident_breaks.gif) | ![The guns of the Dissident](pictures/dissident_guns.gif) |
+|:---:|:---:|
+| The Dissident breaks apart, then grows back | Its guns, up close |
+
 ## Download
 Get it from the [Releases page](https://github.com/Spicy-Spleen/Warden-Protocol/releases). Pick the zip that matches your game:
 - `Warden-Protocol-1.2.0-for-Starsector-0.98.5a.zip`
