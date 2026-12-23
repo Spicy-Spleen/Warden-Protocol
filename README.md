@@ -9,8 +9,8 @@ A mod for Starsector that adds seven AI cores. They can run your colonies, fly y
 
 ## Download
 Get it from the [Releases page](https://github.com/Spicy-Spleen/Warden-Protocol/releases). Pick the zip that matches your game:
-- `Warden-Protocol-1.2.0-for-Starsector-0.98.5a.zip`
-- `Warden-Protocol-1.2.0-for-Starsector-0.98a.zip`
+- `Warden-Protocol-1.2.1-for-Starsector-0.98.5a.zip`
+- `Warden-Protocol-1.2.1-for-Starsector-0.98a.zip`
 
 Each zip has two folders. Put both in your mods folder. `Warden Protocol - New Core Faces` is optional and off until you tick it in the launcher: it gives every Alpha and Omega in the game the new faces, enemies included.
 

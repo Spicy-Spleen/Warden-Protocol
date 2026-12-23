@@ -1,3 +1,16 @@
+Version 1.2.1
+Safe to update in the middle of a game.
+* New icons for the ship captain skills. Captain and governor skills now have a frame in their core's color.
+* The skills of AI core captains and governors have names of their own now: Surge and High Alert, for example, instead of Spark Protocol and Spark Command. What they do has not changed.
+* Willing captains and governors now show stars on their own skill, so you can spot them at a glance. This changes the look only, not their strength. The Willing cores you already have get them too.
+* AI cores from other mods can govern your colonies, if they are as strong as an Alpha Core or stronger. RAT and Tahlan cores have a governor skill each, all others get Adaptive Governance. If a mod has rules of its own for this, those are used. Can be switched off in the settings (Cores).
+* Those cores now also get a bonus in industries: they adapt to the building they are in, like Claude and Companion do. The setting "Other mods' cores in industries" switches it off.
+* New setting "Other mods' cores can go rogue". Switch it off and AI cores from other mods never go rogue, with or without our bonuses.
+* Willing Alphas is now on by default. If you already have the mod, check the setting: your own choice stays saved.
+* Codex: a new page about the Cognitive Integration Module, and one entry that stays closed until you find out for yourself.
+* A core link that ends without a fight is now called a Silent Core Link and has its own icon.
+* A few shop and tooltip texts corrected.
+
 Version 1.2.0
 Safe to update in the middle of a game.
 * Something new is out there. The worst thing a colony can lose control of now comes back in a ship of its own, with guns that can be won from it and nowhere else. With a lot of luck, guns are not all it leaves behind.

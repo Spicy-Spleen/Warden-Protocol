@@ -5,9 +5,9 @@
   "modVersion": {
     "major": 1,
     "minor": 2,
-    "patch": 0
+    "patch": 1
   },
   "starsectorVersion": "0.98.5a",
-  "directDownloadURL": "https://github.com/Spicy-Spleen/Warden-Protocol/releases/download/v1.2.0/Warden-Protocol-1.2.0-for-Starsector-0.98.5a.zip",
+  "directDownloadURL": "https://github.com/Spicy-Spleen/Warden-Protocol/releases/download/v1.2.1/Warden-Protocol-1.2.1-for-Starsector-0.98.5a.zip",
   "changelogURL": "https://raw.githubusercontent.com/Spicy-Spleen/Warden-Protocol/main/CHANGELOG.txt"
 }
