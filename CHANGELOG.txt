@@ -1,3 +1,9 @@
+Version 1.2.2
+Safe to update in the middle of a game.
+* Image compatibility: new setting "Use this mod's portraits for Alpha and Omega Cores" (Look and sound). Switch it off if you use another portrait mod: Alpha and Omega Cores then keep the portraits from that mod, or the base game's. Pictures only, nothing else changes.
+* Fixed: Alpha and Omega Cores switched between this mod's portrait and the one from another portrait mod. Switch the new setting off to stop it.
+* Shorter names: a captain or governor that chose its own name now reads "Concord (Alpha)" instead of "Concord, Willing Alpha Core", which ran into the level bar. The ones you already have change too. Items in your cargo keep the full name.
+
 Version 1.2.1
 Safe to update in the middle of a game.
 * New icons for the ship captain skills. Captain and governor skills now have a frame in their core's color.
