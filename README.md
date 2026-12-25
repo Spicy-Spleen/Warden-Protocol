@@ -25,4 +25,4 @@ The Java files are inside each zip, in `data/scripts`. The source of the cargo t
 - Code: free to use in your own mod, with credit.
 - Art and voices: please ask first.
 
-Made by Spicy Spleen, with AI tools. The full list is in the README inside the zip.
+Idea and design by Spicy Spleen. Most of the code was written with Claude, an AI. The full list of tools is in the README inside the zip.
