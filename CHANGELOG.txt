@@ -1,3 +1,12 @@
+Version 1.3.0
+Safe to update in the middle of a game.
+FROM NOW ON: if you use your own pictures, back them up before you update. Updates can delete the my_own_pictures folder.
+* Your own pictures! "Core portraits" (Look and sound) has a new choice: My own pictures. Swap the pictures in graphics/my_own_pictures for your own, and the mod makes every trust step from them. Press F8 on the campaign map to preview them and set the eye positions. The key can be changed. Pictures you don't swap keep this mod's art.
+* Using another portrait mod? Choose the new "Faces without Alpha/Omega". Alpha and Omega Cores then keep that mod's look, or the base game's, at every trust step, with a trust bar. This replaces the setting "Use this mod's portraits for Alpha and Omega Cores" from 1.2.2. If you had switched that off, choose this one now.
+* "Signals" now leaves Alpha and Omega Cores to the base game or your portrait mod too.
+* New setting "New Alpha and Omega art everywhere": enemies and story scenes show the new art too. Off by default. It replaces the New Core Faces add-on, which is no longer in the download. If you have that folder, you can delete it.
+* Fixed: a new Alpha or Omega captain showed the wrong portrait for a moment.
+
 Version 1.2.2
 Safe to update in the middle of a game.
 * Image compatibility: new setting "Use this mod's portraits for Alpha and Omega Cores" (Look and sound). Switch it off if you use another portrait mod: Alpha and Omega Cores then keep the portraits from that mod, or the base game's. Pictures only, nothing else changes.

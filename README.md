@@ -7,19 +7,28 @@ A mod for Starsector that adds seven AI cores. They can run your colonies, fly y
 |:---:|:---:|
 | The Dissident breaks apart, then grows back | Its guns, up close |
 
+## Use your own portraits
+![You add one picture. The mod makes every trust step from it](pictures/own_portraits.png)
+
+Press F8 in the game to see every step and place the eyes:
+
+![The Adaptive Faces Kit menu](pictures/kit_menu.png)
+
 ## Download
 Get it from the [Releases page](https://github.com/Spicy-Spleen/Warden-Protocol/releases). Pick the zip that matches your game:
-- `Warden-Protocol-1.2.2-for-Starsector-0.98.5a.zip`
-- `Warden-Protocol-1.2.2-for-Starsector-0.98a.zip`
+- `Warden-Protocol-1.3.0-for-Starsector-0.98.5a.zip`
+- `Warden-Protocol-1.3.0-for-Starsector-0.98a.zip`
 
-Each zip has two folders. Put both in your mods folder. `Warden Protocol - New Core Faces` is optional and off until you tick it in the launcher: it gives every Alpha and Omega in the game the new faces, enemies included.
+Unzip it and put the `Warden Protocol` folder in your mods folder.
+
+**Using your own pictures?** Back them up before you update. Updates can delete the `my_own_pictures` folder.
 
 You also need LunaLib and LazyLib.
 
 **Don't remove this mod from a save.** Once you save with it on, that save needs the mod to load.
 
 ## Source code
-The Java files are inside each zip, in `data/scripts`. The source of the cargo tooltip jar is in `src`.
+The Java files are inside each zip, in `data/scripts`. The sources of the two jars are in `src`.
 
 ## Permissions
 - Code: free to use in your own mod, with credit.
