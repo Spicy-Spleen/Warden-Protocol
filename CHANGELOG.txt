@@ -1,3 +1,10 @@
+Version 1.3.1
+Safe to update in the middle of a game.
+If you use your own pictures, back them up before you update. Updates can delete the my_own_pictures folder.
+* Your own pictures burn too: when a core that wears your picture is burned, the scene now shows your picture all the way through. It used to change to this mod's art. The same goes for "Faces without Alpha/Omega".
+* Willing Alpha and Omega Cores now have the full burning scene, like the other cores.
+* Alpha and Omega Cores now change with trust, like the other cores: their faces get clearer the more they trust you, and a Defiant Alpha breaks up. Before, only the bar changed.
+
 Version 1.3.0
 Safe to update in the middle of a game.
 FROM NOW ON: if you use your own pictures, back them up before you update. Updates can delete the my_own_pictures folder.

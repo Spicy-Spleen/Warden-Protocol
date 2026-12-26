@@ -16,8 +16,8 @@ Press F8 in the game to see every step and place the eyes:
 
 ## Download
 Get it from the [Releases page](https://github.com/Spicy-Spleen/Warden-Protocol/releases). Pick the zip that matches your game:
-- `Warden-Protocol-1.3.0-for-Starsector-0.98.5a.zip`
-- `Warden-Protocol-1.3.0-for-Starsector-0.98a.zip`
+- `Warden-Protocol-1.3.1-for-Starsector-0.98.5a.zip`
+- `Warden-Protocol-1.3.1-for-Starsector-0.98a.zip`
 
 Unzip it and put the `Warden Protocol` folder in your mods folder.
 
