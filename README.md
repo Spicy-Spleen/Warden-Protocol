@@ -27,6 +27,9 @@ You also need LunaLib and LazyLib.
 
 **Don't remove this mod from a save.** Once you save with it on, that save needs the mod to load.
 
+## Goes well with
+[Sector Atlas](https://github.com/Spicy-Spleen/Sector-Atlas), my live navigator and save explorer for a second monitor. With both, one of your cores can be your talking navigator.
+
 ## Source code
 The Java files are inside each zip, in `data/scripts`. The sources of the two jars are in `src`.
 
