@@ -1,106 +1,145 @@
-Version 1.3.1
+WARDEN PROTOCOL: CHANGELOG
+==========================
+
+1.3.2
+-----
+Safe to update in the middle of a game.
+- Fixed: AI core captains never got past their first fights. Their days aboard were not counted, so no captain could become Willing by serving on a ship. If a captain in your save had already fought enough for its first step, it gets that step within a day.
+- Cores you never had are now likelier to be the ones that drop, so you meet all seven sooner. How many drop stays the same.
+- Beta Cores won from AI fleets now have a small chance to bring one of this mod's cores along too.
+- Cognitive Integration Modules turn up about twice as often in old Domain sites, and they no longer all but stop after six. Research stations are the best place to look, and one can even hold two.
+- The two special ships that rogue Omegas and the Recusant fly are much easier to win now. Each time you beat one and don't get the ship, your chance for the next one goes up until you do. A ship you win is left drifting where the rogue fleet fell, for you to go and find. The ship comes with one or two of its special weapons. If someone else destroys it, there is a small chance its wreck is left drifting where it fell. If your own patrols or stations did it, they may haul it to that colony's Storage instead.
+- Governors' demands are balanced now. Every demand you meet counts, except on Brutal. Hard demands are always worth more than everyday ones, a core never asks for the same thing twice in a row, and there are new things to ask for: survey data, crew, marines, Gamma Cores, broken modules, a Waystation, a Patrol HQ.
+- AI cores you give to a governor are held, not used up. If it becomes Willing you get them back, and Alpha Cores come back Willing too. If it goes rogue, they go with it and fly in its fleet. Only Omega and Recusant Cores ask for Alphas.
+- Give a governor your Fractured modules and it returns them Pristine once it is Willing.
+- When a governor asks for something as rare as a Pristine Nanoforge, it is a loan now. The core becomes Willing at once, and after 180 days you get the item back, with a Pristine module as thanks. Each kind of item is asked for once per game.
+- Every trust pip makes a governor a third less likely to go rogue.
+- Spark, Lattice, Vector, Mirror and Overclock make their first demand on their first day as governor.
+- Alpha Cores can earn trust as governors too. They ask for nothing, but it takes about two years. Needs the setting Willing Alphas.
+- Rogues hiding on a colony pull harder at the AI captains of a fleet that docks there, and more so the more of them there are. They try at most once a month.
+- New setting, Bigger rogue battles: rogue fleets can have about twice as many ships on the battlefield at once. It is on for Brutal, and you can turn it on or off for any difficulty.
+- Demands, rogue fleets and links have their own Warden Protocol section in the Intel screen.
+- A governor remembers the weapons you gave it.
+- Fixed: the trust bar of Omega governors came and went on the colony screens. It stays now.
+- Fixed: the Recusant's ship was listed as just "Cruiser". It shows its name now: Dissident, or Feral Dissident for the AI version.
+- Rogue AI fleets now recover combat readiness fast between battles, so small fights no longer wear them out. The stronger the core leading them, the faster: an Omega's fleet recovers fastest. Ships you win from them recover at normal speed.
+- When a rogue fleet falls to someone else, the message now names who struck the final blow.
+- When someone else destroys a rogue fleet while you are away, its cores are no longer always lost. Each has a chance to be salvaged into that colony's Storage, and a message tells you either way. Beating the fleet yourself is still the better way to get a core back.
+- Fixed: the Warden Array now shows how long a rogue has been hiding, and one popup no longer opens the moment you leave a colony.
+
+1.3.1
+-----
 Safe to update in the middle of a game.
 If you use your own pictures, back them up before you update. Updates can delete the my_own_pictures folder.
-* Your own pictures burn too: when a core that wears your picture is burned, the scene now shows your picture all the way through. It used to change to this mod's art. The same goes for "Faces without Alpha/Omega".
-* Willing Alpha and Omega Cores now have the full burning scene, like the other cores.
-* Alpha and Omega Cores now change with trust, like the other cores: their faces get clearer the more they trust you, and a Defiant Alpha breaks up. Before, only the bar changed.
+- Your own pictures burn too: when a core that wears your picture is burned, the scene now shows your picture all the way through. It used to change to this mod's art. The same goes for "Faces without Alpha/Omega".
+- Willing Alpha and Omega Cores now have the full burning scene, like the other cores.
+- Alpha and Omega Cores now change with trust, like the other cores: their faces get clearer the more they trust you, and a Defiant Alpha breaks up. Before, only the bar changed.
 
-Version 1.3.0
+1.3.0
+-----
 Safe to update in the middle of a game.
 FROM NOW ON: if you use your own pictures, back them up before you update. Updates can delete the my_own_pictures folder.
-* Your own pictures! "Core portraits" (Look and sound) has a new choice: My own pictures. Swap the pictures in graphics/my_own_pictures for your own, and the mod makes every trust step from them. Press F8 on the campaign map to preview them and set the eye positions. The key can be changed. Pictures you don't swap keep this mod's art.
-* Using another portrait mod? Choose the new "Faces without Alpha/Omega". Alpha and Omega Cores then keep that mod's look, or the base game's, at every trust step, with a trust bar. This replaces the setting "Use this mod's portraits for Alpha and Omega Cores" from 1.2.2. If you had switched that off, choose this one now.
-* "Signals" now leaves Alpha and Omega Cores to the base game or your portrait mod too.
-* New setting "New Alpha and Omega art everywhere": enemies and story scenes show the new art too. Off by default. It replaces the New Core Faces add-on, which is no longer in the download. If you have that folder, you can delete it.
-* Fixed: a new Alpha or Omega captain showed the wrong portrait for a moment.
+- Your own pictures! "Core portraits" (Look and sound) has a new choice: My own pictures. Swap the pictures in graphics/my_own_pictures for your own, and the mod makes every trust step from them. Press F8 on the campaign map to preview them and set the eye positions. The key can be changed. Pictures you don't swap keep this mod's art.
+- Using another portrait mod? Choose the new "Faces without Alpha/Omega". Alpha and Omega Cores then keep that mod's look, or the base game's, at every trust step, with a trust bar. This replaces the setting "Use this mod's portraits for Alpha and Omega Cores" from 1.2.2. If you had switched that off, choose this one now.
+- "Signals" now leaves Alpha and Omega Cores to the base game or your portrait mod too.
+- New setting "New Alpha and Omega art everywhere": enemies and story scenes show the new art too. Off by default. It replaces the New Core Faces add-on, which is no longer in the download. If you have that folder, you can delete it.
+- Fixed: a new Alpha or Omega captain showed the wrong portrait for a moment.
 
-Version 1.2.2
+1.2.2
+-----
 Safe to update in the middle of a game.
-* Image compatibility: new setting "Use this mod's portraits for Alpha and Omega Cores" (Look and sound). Switch it off if you use another portrait mod: Alpha and Omega Cores then keep the portraits from that mod, or the base game's. Pictures only, nothing else changes.
-* Fixed: Alpha and Omega Cores switched between this mod's portrait and the one from another portrait mod. Switch the new setting off to stop it.
-* Shorter names: a captain or governor that chose its own name now reads "Concord (Alpha)" instead of "Concord, Willing Alpha Core", which ran into the level bar. The ones you already have change too. Items in your cargo keep the full name.
+- Image compatibility: new setting "Use this mod's portraits for Alpha and Omega Cores" (Look and sound). Switch it off if you use another portrait mod: Alpha and Omega Cores then keep the portraits from that mod, or the base game's. Pictures only, nothing else changes.
+- Fixed: Alpha and Omega Cores switched between this mod's portrait and the one from another portrait mod. Switch the new setting off to stop it.
+- Shorter names: a captain or governor that chose its own name now reads "Concord (Alpha)" instead of "Concord, Willing Alpha Core", which ran into the level bar. The ones you already have change too. Items in your cargo keep the full name.
 
-Version 1.2.1
+1.2.1
+-----
 Safe to update in the middle of a game.
-* New icons for the ship captain skills. Captain and governor skills now have a frame in their core's color.
-* The skills of AI core captains and governors have names of their own now: Surge and High Alert, for example, instead of Spark Protocol and Spark Command. What they do has not changed.
-* Willing captains and governors now show stars on their own skill, so you can spot them at a glance. This changes the look only, not their strength. The Willing cores you already have get them too.
-* AI cores from other mods can govern your colonies, if they are as strong as an Alpha Core or stronger. RAT and Tahlan cores have a governor skill each, all others get Adaptive Governance. If a mod has rules of its own for this, those are used. Can be switched off in the settings (Cores).
-* Those cores now also get a bonus in industries: they adapt to the building they are in, like Claude and Companion do. The setting "Other mods' cores in industries" switches it off.
-* New setting "Other mods' cores can go rogue". Switch it off and AI cores from other mods never go rogue, with or without our bonuses.
-* Willing Alphas is now on by default. If you already have the mod, check the setting: your own choice stays saved.
-* Codex: a new page about the Cognitive Integration Module, and one entry that stays closed until you find out for yourself.
-* A core link that ends without a fight is now called a Silent Core Link and has its own icon.
-* A few shop and tooltip texts corrected.
+- New icons for the ship captain skills. Captain and governor skills now have a frame in their core's color.
+- The skills of AI core captains and governors have names of their own now: Surge and High Alert, for example, instead of Spark Protocol and Spark Command. What they do has not changed.
+- Willing captains and governors now show stars on their own skill, so you can spot them at a glance. This changes the look only, not their strength. The Willing cores you already have get them too.
+- AI cores from other mods can govern your colonies, if they are as strong as an Alpha Core or stronger. RAT and Tahlan cores have a governor skill each, all others get Adaptive Governance. If a mod has rules of its own for this, those are used. Can be switched off in the settings (Cores).
+- Those cores now also get a bonus in industries: they adapt to the building they are in, like Claude and Companion do. The setting "Other mods' cores in industries" switches it off.
+- New setting "Other mods' cores can go rogue". Switch it off and AI cores from other mods never go rogue, with or without our bonuses.
+- Willing Alphas is now on by default. If you already have the mod, check the setting: your own choice stays saved.
+- Codex: a new page about the Cognitive Integration Module, and one entry that stays closed until you find out for yourself.
+- A core link that ends without a fight is now called a Silent Core Link and has its own icon.
+- A few shop and tooltip texts corrected.
 
-Version 1.2.0
+1.2.0
+-----
 Safe to update in the middle of a game.
-* Something new is out there. The worst thing a colony can lose control of now comes back in a ship of its own, with guns that can be won from it and nowhere else. With a lot of luck, guns are not all it leaves behind.
-* New governor skill icons for every core, and new colony icons for Core Integration, Core Link, Core Severed and rogue fleets.
-* Core icons in your cargo: every cable end has its light now, and a few small picture flaws are gone.
-* AI Placement: more even space around each core, and long names no longer crowd their row.
-* When more than three Omega-class cores broke out together, the extra ones could never be won back. Now every one of them comes back.
-* Fixed: a ship that speeds up its own time shook off a dying core's EMP blast almost at once. It now lasts as long for them as for everyone else.
-* An integrated core now stays with its ship: the Cognitive Integration Module can't be removed while that core is in the seat. If the core ever leaves, the module can come out again.
-* The mod no longer uses any recolored ship art from the base game. If your save has one of those ships, it stays yours and simply takes the look of the game's own ship.
+- Something new is out there. The worst thing a colony can lose control of now comes back in a ship of its own, with guns that can be won from it and nowhere else. With a lot of luck, guns are not all it leaves behind.
+- New governor skill icons for every core, and new colony icons for Core Integration, Core Link, Core Severed and rogue fleets.
+- Core icons in your cargo: every cable end has its light now, and a few small picture flaws are gone.
+- AI Placement: more even space around each core, and long names no longer crowd their row.
+- When more than three Omega-class cores broke out together, the extra ones could never be won back. Now every one of them comes back.
+- Fixed: a ship that speeds up its own time shook off a dying core's EMP blast almost at once. It now lasts as long for them as for everyone else.
+- An integrated core now stays with its ship: the Cognitive Integration Module can't be removed while that core is in the seat. If the core ever leaves, the module can come out again.
+- The mod no longer uses any recolored ship art from the base game. If your save has one of those ships, it stays yours and simply takes the look of the game's own ship.
 
-Version 1.1.3
+1.1.3
+-----
 Safe to update in the middle of a game.
-* The Omega Core has a new portrait of its own, with its own trust steps, Willing picture and Pyre.
-* The Alpha Core has a new portrait in the same style as the mod's other cores, with its trust steps, Defiant and Willing pictures and Pyre.
-* Every Alpha Core you own now shows the new face, also with Willing Alphas switched off.
-* Plain Alpha and Omega Cores in your cargo now show their portrait in the tooltip, like the mod's own cores.
-* New cargo icons for the Alpha, Vector, Mirror, Overclock and Lattice Cores, with matching Willing and Defiant icons. With the add-on on, the plain Alpha Core in your cargo shows the new icon too.
-* New optional add-on, "Warden Protocol - New Core Faces": gives every Alpha and Omega in the game the new faces, enemies included. Turn it on or off in the launcher, then restart.
-* Warden Array: hidden rogues now show their faces in the signature list, Next target and the Warden Network, in hunting order. A signature not yet identified shows static with a question mark.
-* Clearer Warden Array words: matchups read Strong, Even or Weak; a core shows its family (Force, Nexus, Structure) or its class (Beta-class to Omega-class); Tracking shows its bonus and catches.
-* AI cores from other mods now get a fitting class from their own mod (its captain level, else its price), so a Gamma-level core no longer goes rogue like an Alpha. UAF's Neuko cores are set by hand. Other mods can add their own cores in data/config/claudecores_other_cores.json.
-* Fixed: human administrators for hire could have an AI core's governor skill. Administrators you already hired are repaired when you load your save.
-* Intel: incident reports have their own filter instead of crowding Colony threats, and fade after 120 days (mark one as important to keep it). Incident and rogue core entries have a "Delete log entry" button.
-* Fixed: broken core links, answered ultimatums and finished hunts stayed in Intel forever. Now they fade.
-* Fixed: in an incident report opened from Intel, the bounty and colony buttons now take you there, as they do in a new report.
-* Fixed: the mod's special ships were missing the tags that keep the game and other mods from refitting, selling or scattering them.
+- The Omega Core has a new portrait of its own, with its own trust steps, Willing picture and Pyre.
+- The Alpha Core has a new portrait in the same style as the mod's other cores, with its trust steps, Defiant and Willing pictures and Pyre.
+- Every Alpha Core you own now shows the new face, also with Willing Alphas switched off.
+- Plain Alpha and Omega Cores in your cargo now show their portrait in the tooltip, like the mod's own cores.
+- New cargo icons for the Alpha, Vector, Mirror, Overclock and Lattice Cores, with matching Willing and Defiant icons. With the add-on on, the plain Alpha Core in your cargo shows the new icon too.
+- New optional add-on, "Warden Protocol - New Core Faces": gives every Alpha and Omega in the game the new faces, enemies included. Turn it on or off in the launcher, then restart.
+- Warden Array: hidden rogues now show their faces in the signature list, Next target and the Warden Network, in hunting order. A signature not yet identified shows static with a question mark.
+- Clearer Warden Array words: matchups read Strong, Even or Weak; a core shows its family (Force, Nexus, Structure) or its class (Beta-class to Omega-class); Tracking shows its bonus and catches.
+- AI cores from other mods now get a fitting class from their own mod (its captain level, else its price), so a Gamma-level core no longer goes rogue like an Alpha. UAF's Neuko cores are set by hand. Other mods can add their own cores in data/config/claudecores_other_cores.json.
+- Fixed: human administrators for hire could have an AI core's governor skill. Administrators you already hired are repaired when you load your save.
+- Intel: incident reports have their own filter instead of crowding Colony threats, and fade after 120 days (mark one as important to keep it). Incident and rogue core entries have a "Delete log entry" button.
+- Fixed: broken core links, answered ultimatums and finished hunts stayed in Intel forever. Now they fade.
+- Fixed: in an incident report opened from Intel, the bounty and colony buttons now take you there, as they do in a new report.
+- Fixed: the mod's special ships were missing the tags that keep the game and other mods from refitting, selling or scattering them.
 
-Version 1.1.2
+1.1.2
+-----
 Safe to update in the middle of a game.
-* Adjusted core drops: this mod's cores now drop alongside Alpha Cores from Remnant fleets, about one for every two Alphas.
-* If five Alpha Cores in a row come without one, the next brings one for sure.
-* This mod's cores can also turn up in first-time Tech-Mining finds, as often as Alpha Cores.
-* The "Our core drops" setting covers battles too.
-* New console command for testing (needs Console Commands): claudecores loot simulates beaten Remnant fleets and shows what drops.
+- Adjusted core drops: this mod's cores now drop alongside Alpha Cores from Remnant fleets, about one for every two Alphas.
+- If five Alpha Cores in a row come without one, the next brings one for sure.
+- This mod's cores can also turn up in first-time Tech-Mining finds, as often as Alpha Cores.
+- The "Our core drops" setting covers battles too.
+- New console command for testing (needs Console Commands): claudecores loot simulates beaten Remnant fleets and shows what drops.
 
-Version 1.1.1
+1.1.1
+-----
 Safe to update in the middle of a game.
-* Fixed: the game crashed while loading for players whose Java setup or speed mod uses a newer script compiler (Janino 3.0.12).
+- Fixed: the game crashed while loading for players whose Java setup or speed mod uses a newer script compiler (Janino 3.0.12).
 
-Version 1.1.0
+1.1.0
+-----
+New portraits, a rewritten Claude Core and text fixes. Core bonuses and skills are the same.
+- New portraits for all the mod's cores. Their picture now changes with every step of trust, from Defiant to Willing.
+- The Signals setting (portraits without faces) has new pictures too. Only the trust bar changes on them.
+- The Pyre has a new animation, timed to each core's last words.
+- New cargo icons for all the mod's cores, in the same painted style. The Omega Core has a new one too, with a cable like the others.
+- A Defiant Alpha Core keeps the Alpha's own picture now, with a red bar.
+- Willing and Defiant cores are easier to tell apart in your cargo: a whole green line and calm wires, or a broken red line and sparks.
+- The Cognitive Integration Module has new pictures. A Fractured one now glows amber, so you can tell it from a Pristine one.
+- The Overclock Core's skill icons are orange now, like the core.
+- Six of the news report pictures are repainted to match the new portraits.
+- Hand a Willing core to the Luddic Church or the Luddic Path, and you will see it burn. It no longer earns you reputation.
+- The Claude Core is a new character: new face, new voice, new names, and much of his dialogue is new. Read the appendix.
+  A Claude Core you already named keeps its old name.
+- Fixed: AI Placement and the Warden Array console could use the cores in your fleet from anywhere. Now your fleet has to be at the colony. From afar you can use the cores in its Storage, and removed cores go there.
+- Fixed: the Spark, Lattice and Vector texts described older captain skills. They now match what the cores do.
+- Fixed: the Codex was wrong or vague about a few rogue, Warden Array and core link rules.
+- Fixed: the Willing rewards setting listed old numbers.
+- The Warden Array now says "Versatile-class" instead of "Claude-class", for both Claude and Companion cores.
 
-New portraits, a rewritten Claude Core and text fixes. Core bonuses and skills are the same. Safe to update in the middle of a game.
-* New portraits for all the mod's cores. Their picture now changes with every step of trust, from Defiant to Willing.
-* The Signals setting (portraits without faces) has new pictures too. Only the trust bar changes on them.
-* The Pyre has a new animation, timed to each core's last words.
-* New cargo icons for all the mod's cores, in the same painted style. The Omega Core has a new one too, with a cable like the others.
-* A Defiant Alpha Core keeps the Alpha's own picture now, with a red bar.
-* Willing and Defiant cores are easier to tell apart in your cargo: a whole green line and calm wires, or a broken red line and sparks.
-* The Cognitive Integration Module has new pictures. A Fractured one now glows amber, so you can tell it from a Pristine one.
-* The Overclock Core's skill icons are orange now, like the core.
-* Six of the news report pictures are repainted to match the new portraits.
-* Hand a Willing core to the Luddic Church or the Luddic Path, and you will see it burn. It no longer earns you reputation.
-* The Claude Core is a new character: new face, new voice, new names, and much of his dialogue is new. Read the appendix. A Claude Core you already named keeps its old name.
-* Fixed: AI Placement and the Warden Array console could use the cores in your fleet from anywhere. Now your fleet has to be at the colony. From afar you can use the cores in its Storage, and removed cores go there.
-* Fixed: the Spark, Lattice and Vector texts described older captain skills. They now match what the cores do.
-* Fixed: the Codex was wrong or vague about a few rogue, Warden Array and core link rules.
-* Fixed: the Willing rewards setting listed old numbers.
-* The Warden Array now says "Versatile-class" instead of "Claude-class", for both Claude and Companion cores.
+1.0.1
+-----
+- Fixed: recovering the ship a rogue or returning AI core commanded made that core vanish from the loot. You now get both. A named core
+  always comes back when you beat the fleet that was hunting you.
+- Fixed: the same for a ship carrying cores that the Hegemony or a faction's envoy took from you.
+- Fixed: if you saved and loaded before fighting a rogue fleet, its cores could be missing from the loot.
+- Fixed: a core captain on a converted ship could have its skills reset every 2 seconds, which filled the game's log.
 
-Version 1.0.1
-
-* Fixed: recovering the ship a rogue or returning AI core commanded made that core vanish from the loot. You now get both. A named core always comes back when you beat the fleet that was hunting you.
-* Fixed: the same for a ship carrying cores that the Hegemony or a faction's envoy took from you.
-* Fixed: if you saved and loaded before fighting a rogue fleet, its cores could be missing from the loot.
-* Fixed: a core captain on a converted ship could have its skills reset every 2 seconds, which filled the game's log.
-
-Version 1.0.0
-
-First release, for Starsector 0.98a and 0.98.5a. Download the one that matches your game.
-* 0.98.5a version only: AI cores in a Waystation raise its stockpiles instead of cutting demand, like the base game's own cores now do.
+1.0.0
+-----
+First release. This is the Starsector 0.98.5a version.
+- AI cores in a Waystation raise its stockpiles instead of cutting demand, like the base game's own cores now do.
